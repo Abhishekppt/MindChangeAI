@@ -1,5 +1,5 @@
 
- # **MoodifyAI**
+ # **MindChangeAI**
 An AI-powered music recommendation system that detects emotions from facial expressions and suggests songs tailored to the user's mood.
 
 ---
@@ -46,8 +46,8 @@ An AI-powered music recommendation system that detects emotions from facial expr
 
 #### **1. Clone the Repository**
 ```bash
-git clone https://github.com/shivamprasad1001/MoodifyAI.git
-cd MoodifyAI
+git clone https://github.com/Abhishekppt/MindChangeAI.git
+cd MindChangeAI
 ```
 
 #### **2. Install Dependencies**
